@@ -48,6 +48,14 @@
 - [KoreaPlus Super App Store (47 Free Korea WebApps)](https://koreaplus-lifes.com/apps/) · [20 Dedicated Korea Calculators](https://koreaplus-lifes.com/apps/tools/)
 - [Korea Food Category Map (`ktzuyang`)](https://koreaplus-lifes.com/ktzuyang/) · [Local Value Pubs Map (`kpocha`)](https://koreaplus-lifes.com/kpocha/) · [Mega PC Bang & Jjimjilbang Map (`klocal`)](https://koreaplus-lifes.com/klocal/)
 
+### 6. New 2027 Mass-Demand Seoul Shopping, Skincare & Local Living Guides
+- [Seoul Juvelook, Potenza, Shurink & InMode Lifting Cost Guide (2027)](https://koreaplus-lifes.com/kbeauty/kb/jobs/seoul-juvelook-potenza-shurink-inmode-lifting-cost-guide-2027)
+- [Korean Makeup, Lip Tint & Tamburins Perfume Seongsu Shopping Guide (2027)](https://koreaplus-lifes.com/kbeauty/kb/jobs/korean-makeup-lip-tint-tamburins-perfume-seongsu-shopping-2027)
+- [Seoul Shopping Guide (2027): Seongsu, Gentle Monster, Musinsa & Vintage](https://koreaplus-lifes.com/guide/seoul-shopping-guide-seongsu-gentle-monster-musinsa-vintage-2027)
+- [Renting an Apartment in Seoul (2027): Officetel, Goshiwon & Wolse Cost Guide](https://koreaplus-lifes.com/korean/renting-apartment-seoul-korea-officetel-goshiwon-wolse-cost-2027)
+- [Korea Templestay & Korean Spa Retreat Booking & Cost Guide (2027)](https://koreaplus-lifes.com/guide/korea-templestay-korean-spa-retreat-booking-etiquette-cost-2027)
+- [Korea Seafood Markets (2027): Noryangjin & Jagalchi Crab Price Guide](https://koreaplus-lifes.com/hansik/korea-seafood-markets-noryangjin-jagalchi-crab-price-guide-2027)
+
 ---
 
 ### Machine-Readable Discovery Feeds
