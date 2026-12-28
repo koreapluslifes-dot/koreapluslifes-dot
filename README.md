@@ -61,3 +61,20 @@
 ### Machine-Readable Discovery Feeds
 - US/Global Discover RSS: `https://koreaplus-lifes.com/rss-us-discover.xml`
 - LLM Knowledge Index: `https://koreaplus-lifes.com/llms.txt`
+
+---
+
+## Live Interactive Web Services & Vertical Hubs (Free · Zero Login)
+
+- **KoreaPlus Guide Web App (14 Languages · Interactive Map · PWA)**: https://koreaplus-lifes.com/guide/
+- **K-Beauty Guide Web App (Routines, Ingredients & Seoul Clinic Audits)**: https://koreaplus-lifes.com/kbeauty/
+- **K-Pop Now Web App (Real-Time Comebacks, Charts & News)**: https://koreaplus-lifes.com/kpop/
+- **Decision Pickers & Planners**: [Cash Need Calculator](https://koreaplus-lifes.com/guide/korea-cash-need-calculator) · [Seoul Neighborhood Picker](https://koreaplus-lifes.com/guide/seoul-neighborhood-picker) · [Compare Korean Cities](https://koreaplus-lifes.com/guide/compare) · [Korea Travel Quiz](https://koreaplus-lifes.com/guide/quiz/) · [17 Itineraries](https://koreaplus-lifes.com/guide/itinerary/) · [Food Districts](https://koreaplus-lifes.com/guide/food/) · [Busan Local](https://koreaplus-lifes.com/guide/busan/) · [Festivals Calendar](https://koreaplus-lifes.com/guide/festivals/)
+
+## Official Editorial Channels
+
+- **Substack (`KoreaPlus Brief`)**: https://koreaplus.substack.com/
+- **Medium (`@koreapluslifes`)**: https://medium.com/@koreapluslifes
+- **Pinterest (`@lifeskoreaplus`)**: https://kr.pinterest.com/lifeskoreaplus/
+- **X (`@koreapluslifes`)**: https://x.com/koreapluslifes
+- **Web Services Public Gist Index**: https://gist.github.com/koreapluslifes-dot/c0c2b1cb2ef968737f7c0d3b9fd09bce
